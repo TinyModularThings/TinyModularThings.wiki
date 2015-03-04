@@ -13,10 +13,10 @@ Todo List (1.1):
 -Custom Crafter: Allow simply that you can make crafting recipes in the world. Really hard to explain. But it allows to automate machines which would be almost implossible to automate.
 -Wireless Redstone: Because the only versions i saw yet were not that what i did looking for. CB version supports only 1 side and Require FMP (No thanks), Raikas are completly buggy and it did distroy my world (sry Raika), and the original was almost perfect but did not support everything i wanted. ^^" So copying the best version and add all missing features.
 -Portable MJ(Energy): Generators/Batteries/Machines. All portable. Mostly base on MJ which is now kind of dead but the name is simply do not caring at least for me.
--TinyBarrel: Its simply a barrel with small Storage. Not 2048 Items but more than enough.
 -Transdimensional TinyChest/TinyBarrel/TinyTank: Extreme storage. That should explain everything.
 -Laser Mod (Original): I want to bring the Lasermod back to life like it was before. Now i have the source and will work on that.
 -Hemp Items: Simply adding mostly everything what you should be able todo with hemp...
+-IC2 & BC Crossovermod. Just updating and things. Do not know how the licence thing is at the moment but who cares.
 
 Todolist(1.2): Will be done after 1.1 and after this one i will be updating to 1.8 (or if 1.8 is already a thing):
 
